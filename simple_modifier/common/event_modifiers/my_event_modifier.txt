@@ -4,9 +4,12 @@
 
 my_monomer_modifier = {
 	# 加法
-	colonists = 30								# 殖民队数量
-	diplomatic_upkeep = 10						# 外交关系数量
-	missionaries = 5							# 传教士数量
+	possible_policy = 60						# 可用策略槽个数（同时增加三种类别的可用政策槽）
+	free_policy = 60 							# 免费政策个数（同时增加三种类别的免费政策）
+	idea_cost = -0.75							# 开启理念所需花费的君主点数
+	# colonists = 30							# 殖民队数量
+	# diplomatic_upkeep = 10					# 外交关系数量
+	# missionaries = 5							# 传教士数量
 	#imperial_mandate = 0.5						# 月度天命值：中华帝国专用
 	#max_absolutism = 50						# 最大专制度上限
 	#free_leader_pool = 10						# 不需付出额外军事点数来维持的将领数量
@@ -18,7 +21,6 @@ my_monomer_modifier = {
 	#build_cost = -10							# 建筑花费
 	#development_cost = -0.1					# 提升发展度花费
 	#build_time = -1.5							# 建筑时间
-	#development_cost = -5.5					# 提升发展度花费
 	#core_creation = -1.5						# 建造核心花费
 	#province_warscore_cost = -0.5				# 省份战争分数花费：割取敌方省份战争分数花费，此为全局buff
 	#colonist_placement_chance = 0.25			# 殖民过程中移民的安置概率，只在殖民过程中起效
@@ -38,30 +40,33 @@ only_fra_modifier = {
 	all_estate_influence_modifier = -0.5			# 本国 所有阶层影响力修正
 	reduced_liberty_desire_on_other_continent = 35	# 消减附庸国对首都在不同大陆的宗主国的自由渴望度（此项应用于宗主国）
 	possible_policy = 2								# 可用策略槽个数（同时增加三种类别的可用政策槽）
-	province_warscore_cost = -0.25					# 省份战争分数花费：割取敌方省份战争分数花费，此为全局buff
+	# province_warscore_cost = -0.25				# 省份战争分数花费：割取敌方省份战争分数花费，此为全局buff
+	# merchants = 10								# 商人数量
 	# 陆军/海军修正
 	discipline = 0.05								# 训练度
 	land_morale = 0.1								# 陆军士气
 	naval_morale = 0.1								# 海军士气
 	army_tradition = 1								# 年度陆军传统
 	# navy_tradition = 1							# 年度海军传统
-	# land_forcelimit_modifier = 0.1				# 修正陆军上限（百分比）
-	naval_forcelimit_modifier = 1					# 海军上限修正（百分比）
+	# land_forcelimit_modifier = 1					# 修正陆军上限（百分比）
+	# naval_forcelimit_modifier = 1					# 海军上限修正（百分比）
 	# 特殊部队修正
 	has_musketeer = yes								# 允许招募火枪手：国家修正
 	allowed_musketeer_fraction = 0.4				# 可招募火枪手的比例
 	can_recruit_hussars = yes						# 允许招募翼骑兵：国家修正
 	amount_of_hussars = 100							# 额外可招募的翼骑兵上限
 	has_man_of_war = yes							# 允许建造主力舰：国家修正
-	allowed_man_of_war_fraction = 0.9				# 可招募主力舰的比例
+	allowed_man_of_war_fraction = 1.2				# 可招募主力舰的比例
 	has_voc_indiamen = yes							# 允许建造东印度商船：国家修正
-	allowed_voc_indiamen_fraction = 0.4				# 可招募东印度商船的比例
+	allowed_voc_indiamen_fraction = 0.6				# 可招募东印度商船的比例
 	has_galleass = yes								# 允许建造加莱赛战船：国家修正
+	# allowed_galleass_fraction = 1.0				# 可招募加莱赛战船的比例
 }
 
 fra_rus_qng_modifier = {
 	# diplomatic_upkeep = 15					# 外交关系数量
 	# imperial_authority_value = 1.0			# 月度帝国权威（数值）：神圣罗马帝国专用
+	yearly_harmony = 2.5						# 年度和谐度（儒教）
 	imperial_mandate = 1.0						# 月度天命值：中华帝国专用
 	governing_capacity = 5000					# 行政容量上限
 }

@@ -604,42 +604,42 @@ country_decisions = {
 	# 	}
 	# }
 
-	# my_monomer_modifier = {
-	# 	major = yes
-	# 	color = { 127 0 127 }
-	# 	potential = {
-	# 		ai = no
-	# 	}
-	# 	effect = {
-	# 		# every_country = {
-	# 		# 	if = {
-	# 		# 		limit = {
-	# 		# 			has_country_modifier = my_monomer_modifier
-	# 		# 			NOT = {
-	# 		# 				tag = ROOT
-	# 		# 			}
-	# 		# 		}
-	# 		# 		remove_country_modifier = my_monomer_modifier
-	# 		# 	}
-	# 		# }
+	my_monomer_modifier = {
+		major = yes
+		color = { 127 0 127 }
+		potential = {
+			ai = no
+		}
+		effect = {
+			# every_country = {
+			# 	if = {
+			# 		limit = {
+			# 			has_country_modifier = my_monomer_modifier
+			# 			NOT = {
+			# 				tag = ROOT
+			# 			}
+			# 		}
+			# 		remove_country_modifier = my_monomer_modifier
+			# 	}
+			# }
 
-	# 		if = {
-	# 			limit = {
-	# 				has_country_modifier = my_monomer_modifier
-	# 			}
-	# 			remove_country_modifier = my_monomer_modifier
-	# 		}
-	# 		else = {
-	# 			add_country_modifier = {
-	# 				name = my_monomer_modifier
-	# 				duration = -1	# -1:无限时间
-	# 			}
-	# 		}
-	# 	}
-	# 	ai_will_do = {
-	# 		factor = 0
-	# 	}
-	# }
+			if = {
+				limit = {
+					has_country_modifier = my_monomer_modifier
+				}
+				remove_country_modifier = my_monomer_modifier
+			}
+			else = {
+				add_country_modifier = {
+					name = my_monomer_modifier
+					duration = -1	# -1:无限时间
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
 	# my_move_capital = {
 	# 	major = yes
 	# 	color = { 127 0 127 }
