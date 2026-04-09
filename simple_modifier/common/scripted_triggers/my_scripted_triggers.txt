@@ -1,0 +1,57 @@
+my_no_8_idea_group_trigger = {
+	if = {
+		limit = {
+			ai = yes
+		}
+		my_idea_group_trigger = { min_adm_tech_value = 29 max_adm_tech_value = 33 calc_amount_value = 8 }
+		my_idea_group_trigger = { min_adm_tech_value = 26 max_adm_tech_value = 29 calc_amount_value = 7 }
+		my_idea_group_trigger = { min_adm_tech_value = 22 max_adm_tech_value = 26 calc_amount_value = 6 }
+		my_idea_group_trigger = { min_adm_tech_value = 18 max_adm_tech_value = 22 calc_amount_value = 5 }
+		my_idea_group_trigger = { min_adm_tech_value = 14 max_adm_tech_value = 18 calc_amount_value = 4 }
+		my_idea_group_trigger = { min_adm_tech_value = 10 max_adm_tech_value = 14 calc_amount_value = 3 }
+		my_idea_group_trigger = { min_adm_tech_value = 7  max_adm_tech_value = 10 calc_amount_value = 2 }
+		my_idea_group_trigger = { min_adm_tech_value = 5  max_adm_tech_value = 7  calc_amount_value = 1 }
+		my_idea_group_trigger = { min_adm_tech_value = 0  max_adm_tech_value = 5  calc_amount_value = 0 }
+	}
+}
+
+my_idea_group_trigger = {
+	if = {
+		limit = {
+			adm_tech = $min_adm_tech_value$
+			NOT = {
+				adm_tech = $max_adm_tech_value$
+			}
+		}
+		NOT = {
+			calc_true_if = {
+				has_idea_group = innovativeness_ideas
+				has_idea_group = religious_ideas
+				has_idea_group = economic_ideas
+				has_idea_group = expansion_ideas
+				has_idea_group = administrative_ideas
+				has_idea_group = humanist_ideas
+				has_idea_group = infrastructure_ideas
+				has_idea_group = spy_ideas
+				has_idea_group = diplomatic_ideas
+				has_idea_group = trade_ideas
+				has_idea_group = exploration_ideas
+				has_idea_group = maritime_ideas
+				has_idea_group = influence_ideas
+				has_idea_group = court_ideas
+				has_idea_group = aristocracy_ideas
+				has_idea_group = offensive_ideas
+				has_idea_group = defensive_ideas
+				has_idea_group = quality_ideas
+				has_idea_group = quantity_ideas
+				has_idea_group = naval_ideas
+				has_idea_group = theocracy_gov_ideas
+				has_idea_group = indigenous_ideas
+				has_idea_group = horde_gov_ideas
+				has_idea_group = plutocracy_ideas
+				has_idea_group = mercenary_ideas
+				amount = $calc_amount_value$
+			}
+		}
+	}
+}

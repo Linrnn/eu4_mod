@@ -1,3 +1,262 @@
+on_startup = {
+	emperor = {
+		save_global_event_target_as = Emperor
+	}
+	if = {
+		limit = {
+			has_dlc = "Mandate of Heaven"
+		}
+		if = {
+			limit = { is_emperor_of_china = yes }
+			save_global_event_target_as = EmperorOfChina
+		}
+	}
+	else = {
+		if = {
+			limit = { has_reform = celestial_empire }
+			save_global_event_target_as = EmperorOfChina
+		}
+	}
+	events = {
+		muslim_school_events.20 #Pick School
+		flavor_got.1 #Event for Gotland to select their mission tree
+		flavor_mng.42 #Event for the starting situation of the Ming 
+		#flavor_fra.15000 #Make the French Revolution happen if starting in 1789
+		flavor_mos.1 #Event regarding the Tatar Yoke
+		flavor_fra.206 # Setup the general for missions
+		flavor_geo.1 # Disaster info
+		flavor_mam.111 # Mamluks-Syria relations
+	}
+	on_startup_effect = yes
+	on_startup_dlc_cleanup_effect = yes
+	initialize_schools_effect = yes #This is only used here but is used for readability of on_action file.
+	# ============以上原版所有，以下拓展新增============
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SEKGY_startup_flag
+			}
+		}
+		set_global_flag = SEKGY_startup_flag
+		every_country = {
+			my_remove_all_basic_ideas = { }
+		}
+	}
+}
+
+on_create_vassal = {
+	on_religion_change_estate_privileges_effect = yes
+	if = {
+		limit = {
+			tag = TUR
+			HUN = { has_country_modifier = hun_avenge_varna }
+		}
+		HUN = { remove_country_modifier = hun_avenge_varna }
+	}
+	if = {
+		limit = {
+			ai = no
+			tag = BOH
+			has_dlc = "Winds of Change"
+			not_in_mission_preview_mode = { key = BOH_RELIGION }
+			NOT = { mission_completed = boh_hussite_regency }
+		}
+		enable_branching_mission_review_without_ai  = {
+			key = BOH_RELIGION
+		}
+	}
+    if = {
+        limit = {
+			ai = no
+            tag = HSN
+            has_dlc = "Winds of Change"
+			not_in_mission_preview_mode = { key = HSN }
+			NOT = { mission_completed = hsn_fate_of_anatolia }
+        }
+        enable_branching_mission_review_without_ai  = {
+            key = HSN
+        }
+    }
+    if = {
+        limit = {
+			ai = no
+            tag = HSN
+            has_dlc = "Winds of Change"
+			not_in_mission_preview_mode = { key = HSN2 }
+			NOT = { mission_completed = hsn_sultan_shah }
+        }
+        enable_branching_mission_review_without_ai  = {
+            key = HSN2
+        }
+    }
+	if = {
+		limit = {
+			has_dlc = "Emperor"
+			FROM = {
+				is_revolutionary = yes
+			}
+		}
+		change_government = republic
+		add_government_reform = junior_revolutionary_republic_reform
+		set_country_flag = had_revolution
+	}
+	if = {
+		limit = {
+			tag = PAP
+		}
+		change_government = theocracy
+		change_religion = catholic
+		add_government_reform = papacy_reform
+		adopt_reform_progress = FROM
+	}
+	if = {
+		limit = { NOT = { is_year = 1445 } }
+		set_country_flag = released_in_1444
+	}
+	# ============以上原版所有，以下拓展新增============
+	if = {
+		limit = {
+			my_no_8_idea_group_trigger = no
+		}
+		my_remove_all_basic_ideas = { }
+	}
+}
+
+on_country_released = {
+	if = {
+		limit = {
+			ai = no
+			tag = BOH
+			has_dlc = "Winds of Change"
+			not_in_mission_preview_mode = { key = BOH_RELIGION }
+			NOT = { mission_completed = boh_hussite_regency }
+		}
+		enable_branching_mission_review_without_ai  = {
+			key = BOH_RELIGION
+		}
+	}
+    if = {
+        limit = {
+			ai = no
+            tag = HSN
+            has_dlc = "Winds of Change"
+			not_in_mission_preview_mode = { key = HSN }
+			NOT = { mission_completed = hsn_fate_of_anatolia }
+        }
+        enable_branching_mission_review_without_ai  = {
+            key = HSN
+        }
+    }
+    if = {
+        limit = {
+			ai = no
+            tag = HSN
+            has_dlc = "Winds of Change"
+			not_in_mission_preview_mode = { key = HSN2 }
+			NOT = { mission_completed = hsn_sultan_shah }
+        }
+        enable_branching_mission_review_without_ai  = {
+            key = HSN2
+        }
+    }
+	if = {
+		limit = {
+			tag = PAP
+		}
+		change_government = theocracy
+		change_religion = catholic
+		add_government_reform = papacy_reform
+		adopt_reform_progress = FROM
+	}
+	if = {
+		limit = {
+			FROM = { has_reform = religious_permanent_revolution_reform }
+			NOT = { tag = PAP }
+		}
+		change_religion = FROM
+		adopt_reform_progress = FROM
+		add_country_modifier = {
+			name = global_holy_war_released_modifier
+			duration = 3650
+			hidden = yes
+		}
+		capital_scope = {
+			change_religion = FROM
+		}
+	}
+	if = {
+		limit = { NOT = { is_year = 1445 } }
+		set_country_flag = released_in_1444
+	}
+	# ============以上原版所有，以下拓展新增============
+	if = {
+		limit = {
+			my_no_8_idea_group_trigger = no
+		}
+		my_remove_all_basic_ideas = { }
+	}
+}
+
+on_country_creation = {
+	if = {
+		limit = {
+			tag = PAP
+			OR = {
+				NOT = {
+					religion = catholic
+				}
+				NOT = {
+					has_reform = papacy_reform
+				}
+				NOT = {
+					government = theocracy
+				}
+			}
+		}
+		change_religion = catholic
+		change_government = theocracy
+		add_government_reform = papacy_reform
+	}
+	# ============以上原版所有，以下拓展新增============
+	if = {
+		limit = {
+			my_no_8_idea_group_trigger = no
+		}
+		my_remove_all_basic_ideas = { }
+	}
+}
+
+on_colonial_nation_established = {
+	# ============以上原版所有，以下拓展新增============
+	if = {
+		limit = {
+			my_no_8_idea_group_trigger = no
+		}
+		my_remove_all_basic_ideas = { }
+	}
+}
+
+on_create_client_state = {
+	if = { 
+		limit = { 
+			FROM = { mission_completed = fra_grande_armee }
+		}
+		FROM = {
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 10
+			}
+		}
+	}
+	# ============以上原版所有，以下拓展新增============
+	if = {
+		limit = {
+			my_no_8_idea_group_trigger = no
+		}
+		my_remove_all_basic_ideas = { }
+	}
+}
+
 # # province
 # on_adm_development = {
 # 	on_development_effect = { type = adm }

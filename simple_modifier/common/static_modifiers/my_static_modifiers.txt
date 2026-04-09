@@ -61,7 +61,7 @@ all_nations = {
 
 	# 以下是原版修正
 	# global_tax_income = 12
-	# land_forcelimit	= 6
+	# land_forcelimit = 6
 	# naval_forcelimit = 12
 }
 
