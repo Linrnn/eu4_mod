@@ -10,6 +10,8 @@ my_monomer_modifier = {
 	possible_dip_policy = 70					# 修改外交政策槽位数量
 	free_mil_policy = 65						# 修改可用的军事政策数量
 	possible_mil_policy = 65					# 修改军事政策槽位数量
+	all_estate_possible_privileges = 4			# 本国 所有阶层的特权槽
+	global_supply_limit_modifier = 1			# 修改省份的补给上限
 	# possible_policy = 20						# 修改所有政策槽位的数量
 	# free_policy = 20 							# 修改所有免费策略的数量
 	# idea_cost = -0.75							# 开启理念所需花费的君主点数
@@ -23,12 +25,12 @@ my_monomer_modifier = {
 	#allowed_num_of_buildings = 5				# 当地可建筑格子上限
 
 	# 乘法
+	# province_warscore_cost = -20				# 省份战争分数花费：割取敌方省份战争分数花费
 	#culture_conversion_cost = -12				# 转化省份文化的外交点数花费
 	#build_cost = -10							# 建筑花费
 	#development_cost = -0.1					# 提升发展度花费
 	#build_time = -1.5							# 建筑时间
 	#core_creation = -1.5						# 建造核心花费
-	#province_warscore_cost = -0.5				# 省份战争分数花费：割取敌方省份战争分数花费，此为全局buff
 	#colonist_placement_chance = 0.25			# 殖民过程中移民的安置概率，只在殖民过程中起效
 	#global_institution_spread = 0.1			# 全局思潮传播速度
 

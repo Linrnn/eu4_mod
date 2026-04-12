@@ -218,8 +218,9 @@ country_event = {
 	}
 	option = { # 法兰西 FRA
 		name = my_province_own_FRA
-		alloc_capital = { province_value = 183 tag_value = FRA }
+		alloc_capital = { province_value = 183								tag_value = FRA }
 		alloc_province = { range_value = france_region						tag_value = FRA }
+		# 低地
 		alloc_province = { range_value = wallonia_area						tag_value = FRA }
 		alloc_province = { range_value = flanders_area						tag_value = FRA }
 		ai_chance = { factor = 0 }
@@ -227,331 +228,414 @@ country_event = {
 	option = { # 西班牙 CAS -> SPA
 		name = my_province_own_SPA
 		# alloc_tag = { cur_tag = CAS new_tag = SPA }
-		alloc_capital = { province_value = 217 tag_value = CAS }
-		alloc_province = { range_value = iberia_region					tag_value = CAS }
+		# alloc_capital = { province_value = 217 tag_value = CAS }
+		alloc_capital_01 = { province_value = 217							tag_value_0 = CAS tag_value_1 = SPA }
+		alloc_province_01 = { range_value = iberia_region					tag_value_0 = CAS tag_value_1 = SPA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 大不列颠 ENG -> GBR
 		name = my_province_own_GBR
 		# alloc_tag = { cur_tag = ENG new_tag = GBR }
-		alloc_capital = { province_value = 236 tag_value = ENG }
-		alloc_province = { range_value = british_isles_region			tag_value = ENG }
+		alloc_capital_01 = { province_value = 236							tag_value_0 = ENG tag_value_1 = GBR }
+		alloc_province_01 = { range_value = british_isles_region			tag_value_0 = ENG tag_value_1 = GBR }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 意大利 SAV -> ITA
 		name = my_province_own_ITA
 		# alloc_tag = { cur_tag = SAV new_tag = ITA }
-		alloc_capital = { province_value = 118 tag_value = SAV }
-		alloc_province = { range_value = italy_region					tag_value = SAV }
+		alloc_capital_01 = { province_value = 118							tag_value_0 = SAV tag_value_1 = ITA }
+		alloc_province_01 = { range_value = italy_region					tag_value_0 = SAV tag_value_1 = ITA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 尼德兰 HOL -> NED
 		name = my_province_own_NED
 		# alloc_tag = { cur_tag = HOL new_tag = NED }
-		alloc_capital = { province_value = 97 tag_value = HOL }
-		alloc_province = { range_value = holland_area					tag_value = HOL }
-		alloc_province = { range_value = frisia_area					tag_value = HOL }
-		alloc_province = { range_value = brabant_area					tag_value = HOL }
-		alloc_province = { range_value = north_brabant_area				tag_value = HOL }
+		alloc_capital_01 = { province_value = 97							tag_value_0 = HOL tag_value_1 = NED }
+		alloc_province_01 = { range_value = low_countries_region			tag_value_0 = HOL tag_value_1 = NED }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 施瓦本 ULM -> SWA
 		name = my_province_own_SWA
 		# alloc_tag = { cur_tag = ULM new_tag = SWA }
-		alloc_capital = { province_value = 1872 tag_value = ULM }
-		alloc_province = { range_value = switzerland_area				tag_value = ULM }
-		alloc_province = { range_value = lower_bavaria_area				tag_value = ULM }
-		alloc_province = { range_value = upper_bavaria_area				tag_value = ULM }
-		alloc_province = { range_value = east_bavaria_area				tag_value = ULM }
-		alloc_province = { range_value = franconia_area					tag_value = ULM }
-		alloc_province = { range_value = upper_franconia_area			tag_value = ULM }
-		alloc_province = { range_value = lower_swabia_area				tag_value = ULM }
-		alloc_province = { range_value = upper_swabia_area				tag_value = ULM }
-		alloc_province = { range_value = upper_rhineland_area			tag_value = ULM }
-		alloc_province = { range_value = romandie_area					tag_value = ULM }
-		alloc_province = { range_value = palatinate_area				tag_value = ULM }
-		alloc_province = { range_value = alsace_area					tag_value = ULM }
+		alloc_capital_01 = { province_value = 1872							tag_value_0 = ULM tag_value_1 = SWA }
+		# 南德意志
+		alloc_province_01 = { range_value = switzerland_area				tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = lower_bavaria_area				tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = upper_bavaria_area				tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = east_bavaria_area				tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = franconia_area					tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = upper_franconia_area			tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = lower_swabia_area				tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = upper_swabia_area				tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = upper_rhineland_area			tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = romandie_area					tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = palatinate_area					tag_value_0 = ULM tag_value_1 = SWA }
+		alloc_province_01 = { range_value = alsace_area						tag_value_0 = ULM tag_value_1 = SWA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 汉诺威 BRE -> HAN
 		name = my_province_own_HAN
 		# alloc_tag = { cur_tag = BRE new_tag = HAN }
-		alloc_capital = { province_value = 1874 tag_value = BRE }
-		alloc_province = { range_value = north_rhine_area				tag_value = BRE }
-		alloc_province = { range_value = lower_rhineland_area			tag_value = BRE }
-		alloc_province = { range_value = westphalia_area				tag_value = BRE }
-		alloc_province = { range_value = north_westphalia_area			tag_value = BRE }
-		alloc_province = { range_value = hesse_area						tag_value = BRE }
-		alloc_province = { range_value = lower_saxony_area				tag_value = BRE }
-		alloc_province = { range_value = weser_area						tag_value = BRE }
-		alloc_province = { range_value = holstein_area					tag_value = BRE }
-		alloc_province = { range_value = braunschweig_area				tag_value = BRE }
+		alloc_capital_01 = { province_value = 1874							tag_value_0 = BRE tag_value_1 = HAN }
+		# 北德意志
+		alloc_province_01 = { range_value = north_rhine_area				tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = lower_rhineland_area			tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = westphalia_area					tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = north_westphalia_area			tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = hesse_area						tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = lower_saxony_area				tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = weser_area						tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = holstein_area					tag_value_0 = BRE tag_value_1 = HAN }
+		alloc_province_01 = { range_value = braunschweig_area				tag_value_0 = BRE tag_value_1 = HAN }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 突尼斯 TUN
 		name = my_province_own_TUN
-		alloc_capital = { province_value = 341 tag_value = TUN }
-		alloc_province = { range_value = maghreb_region					tag_value = TUN }
+		alloc_capital = { province_value = 341								tag_value = TUN }
+		alloc_province = { range_value = maghreb_region						tag_value = TUN }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 普鲁士 BRA -> PRU
 		name = my_province_own_PRU
 		# alloc_tag = { cur_tag = BRA new_tag = PRU }
-		alloc_capital = { province_value = 50 tag_value = BRA }
-		alloc_province = { range_value = south_saxony_area				tag_value = PRU }
-		alloc_province = { range_value = northern_saxony_area			tag_value = BRA }
-		alloc_province = { range_value = thuringia_area					tag_value = BRA }
-		alloc_province = { range_value = neumark_area					tag_value = BRA }
-		alloc_province = { range_value = mittelmark_area				tag_value = BRA }
-		alloc_province = { range_value = vorpommern_area				tag_value = BRA }
-		alloc_province = { range_value = hinter_pommern_area			tag_value = BRA }
-		alloc_province = { range_value = mecklenburg_area				tag_value = BRA }
-		alloc_province = { range_value = lusatia_area					tag_value = BRA }
-		alloc_province = { range_value = silesia_area					tag_value = BRA }
-		alloc_province = { range_value = east_prussia_area				tag_value = BRA }
+		alloc_capital_01 = { province_value = 50							tag_value_0 = BRA tag_value_1 = PRU }
+		# 北德意志
+		alloc_province_01 = { range_value = south_saxony_area				tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = northern_saxony_area			tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = thuringia_area					tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = neumark_area					tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = mittelmark_area					tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = vorpommern_area					tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = hinter_pommern_area				tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = mecklenburg_area				tag_value_0 = BRA tag_value_1 = PRU }
+		alloc_province_01 = { range_value = lusatia_area					tag_value_0 = BRA tag_value_1 = PRU }
+		# 波兰
+		alloc_province_01 = { range_value = silesia_area					tag_value_0 = BRA tag_value_1 = PRU }
+		# 波罗的
+		alloc_province_01 = { range_value = east_prussia_area				tag_value_0 = BRA tag_value_1 = PRU }
+		ai_chance = { factor = 0 }
+	}
+	option = { # 瑞士 SWI
+		name = my_province_own_SWI
+		alloc_release = { range_value = 165									tag_value = SWI }
+		alloc_capital = { province_value = 165 								tag_value = SWI }
+		# 南德意志
+		alloc_province = { range_value = switzerland_area					tag_value = SWI }
+		alloc_province = { range_value = romandie_area						tag_value = SWI }
+		ai_chance = { factor = 0 }
+	}
+	option = { # 德意志 BRA -> GER
+		name = my_province_own_GER
+		# alloc_tag = { cur_tag = BRA new_tag = GER }
+		alloc_capital_01 = { province_value = 50							tag_value_0 = BRA tag_value_1 = GER }
+		# 北德意志
+		alloc_province_01 = { range_value = south_saxony_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = northern_saxony_area			tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = thuringia_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = neumark_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = mittelmark_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = vorpommern_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = hinter_pommern_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = mecklenburg_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = lusatia_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = north_rhine_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = lower_rhineland_area			tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = westphalia_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = north_westphalia_area			tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = hesse_area						tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = lower_saxony_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = weser_area						tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = holstein_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = braunschweig_area				tag_value_0 = BRA tag_value_1 = GER }
+		# 波兰
+		alloc_province_01 = { range_value = silesia_area					tag_value_0 = BRA tag_value_1 = GER }
+		# 南德意志
+		alloc_province_01 = { range_value = lower_bavaria_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_bavaria_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = east_bavaria_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = franconia_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_franconia_area			tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = lower_swabia_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_swabia_area				tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_rhineland_area			tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = palatinate_area					tag_value_0 = BRA tag_value_1 = GER }
+		alloc_province_01 = { range_value = alsace_area						tag_value_0 = BRA tag_value_1 = GER }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 斯堪的纳维亚 SWE -> SCA
 		name = my_province_own_SCA
 		# alloc_tag = { cur_tag = SWE new_tag = SCA }
-		alloc_capital = { province_value = 1 tag_value = SWE }
-		alloc_province = { range_value = scandinavia_region				tag_value = SWE }
-		alloc_province = { range_value = livonia_area					tag_value = SWE }
-		alloc_province = { range_value = estonia_ingria_area			tag_value = SWE }
-		alloc_province = { range_value = curonia_area					tag_value = SWE }
+		alloc_capital_01 = { province_value = 1								tag_value_0 = SWE tag_value_1 = SCA }
+		alloc_province_01 = { range_value = scandinavia_region				tag_value_0 = SWE tag_value_1 = SCA }
+		# 波罗的
+		alloc_province_01 = { range_value = livonia_area					tag_value_0 = SWE tag_value_1 = SCA }
+		alloc_province_01 = { range_value = estonia_ingria_area				tag_value_0 = SWE tag_value_1 = SCA }
+		alloc_province_01 = { range_value = curonia_area					tag_value_0 = SWE tag_value_1 = SCA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 奥地利-匈牙利 HAB -> AUH
 		name = my_province_own_AUH
 		# alloc_tag = { cur_tag = HAB new_tag = AUH }
-		alloc_capital = { province_value = 134 tag_value = HAB }
-		alloc_province = { range_value = tirol_area						tag_value = HAB }
-		alloc_province = { range_value = austria_proper_area			tag_value = HAB }
-		alloc_province = { range_value = inner_austria_area				tag_value = HAB }
-		alloc_province = { range_value = carinthia_area					tag_value = HAB }
-		alloc_province = { range_value = erzgebirge_area				tag_value = HAB }
-		alloc_province = { range_value = bohemia_area					tag_value = HAB }
-		alloc_province = { range_value = moravia_area					tag_value = HAB }
-		alloc_province = { range_value = transdanubia_area				tag_value = HAB }
-		alloc_province = { range_value = alfold_area					tag_value = HAB }
-		alloc_province = { range_value = slovakia_area					tag_value = HAB }
-		alloc_province = { range_value = transylvania_area				tag_value = HAB }
-		alloc_province = { range_value = southern_transylvania_area		tag_value = HAB }
-		alloc_province = { range_value = croatia_area					tag_value = HAB }
-		alloc_province = { range_value = east_adriatic_coast_area		tag_value = HAB }
-		alloc_province = { range_value = slavonia_area					tag_value = HAB }
+		alloc_capital_01 = { province_value = 134							tag_value_0 = HAB tag_value_1 = AUH }
+		# 南德意志
+		alloc_province_01 = { range_value = tirol_area						tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = austria_proper_area				tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = inner_austria_area				tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = carinthia_area					tag_value_0 = HAB tag_value_1 = AUH }
+		# 北德意志
+		alloc_province_01 = { range_value = erzgebirge_area					tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = bohemia_area					tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = moravia_area					tag_value_0 = HAB tag_value_1 = AUH }
+		# 喀尔巴什
+		alloc_province_01 = { range_value = transdanubia_area				tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = alfold_area						tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = slovakia_area					tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = transylvania_area				tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = southern_transylvania_area		tag_value_0 = HAB tag_value_1 = AUH }
+		# 巴尔干
+		alloc_province_01 = { range_value = croatia_area					tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = east_adriatic_coast_area		tag_value_0 = HAB tag_value_1 = AUH }
+		alloc_province_01 = { range_value = slavonia_area					tag_value_0 = HAB tag_value_1 = AUH }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 俄罗斯 MOS -> RUS
 		name = my_province_own_RUS
 		# alloc_tag = { cur_tag = MOS new_tag = RUS }
-		alloc_capital = { province_value = 295 tag_value = MOS }
-		alloc_province = { range_value = russia_region					tag_value = MOS }
-		alloc_province = { range_value = ural_region					tag_value = MOS }
-		alloc_province = { range_value = crimea_region					tag_value = MOS }
-		alloc_province = { range_value = caucasia_region				tag_value = MOS }
-		alloc_province = { range_value = west_dniepr_area				tag_value = MOS }
-		alloc_province = { range_value = east_dniepr_area				tag_value = MOS }
-		alloc_province = { range_value = sloboda_ukraine_area			tag_value = MOS }
-		alloc_province = { range_value = white_ruthenia_area			tag_value = MOS }
-		alloc_province = { range_value = podolia_volhynia_area			tag_value = MOS }
-		alloc_province = { range_value = smolensk_area					tag_value = MOS }
-		alloc_province = { range_value = minsk_area						tag_value = MOS }
-		alloc_province = { range_value = chernigov_area					tag_value = MOS }
+		alloc_capital_01 = { province_value = 295							tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = russia_region					tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = ural_region						tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = crimea_region					tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = caucasia_region					tag_value_0 = MOS tag_value_1 = RUS }
+		# 鲁塞尼亚
+		alloc_province_01 = { range_value = west_dniepr_area				tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = east_dniepr_area				tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = sloboda_ukraine_area			tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = white_ruthenia_area				tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = podolia_volhynia_area			tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = smolensk_area					tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = minsk_area						tag_value_0 = MOS tag_value_1 = RUS }
+		alloc_province_01 = { range_value = chernigov_area					tag_value_0 = MOS tag_value_1 = RUS }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 波兰立陶宛联邦 POL -> PLC
 		name = my_province_own_PLC
 		# alloc_tag = { cur_tag = POL new_tag = PLC }
-		alloc_capital = { province_value = 257 tag_value = POL }
-		alloc_province = { range_value = wielkopolska_area				tag_value = POL }
-		alloc_province = { range_value = malopolska_area				tag_value = POL }
-		alloc_province = { range_value = red_ruthenia_area				tag_value = POL }
-		alloc_province = { range_value = mazovia_area					tag_value = POL }
-		alloc_province = { range_value = central_poland_area			tag_value = POL }
-		alloc_province = { range_value = sandomierz_area				tag_value = POL }
-		alloc_province = { range_value = kuyavia_area					tag_value = POL }
-		alloc_province = { range_value = podlasie_area					tag_value = POL }
-		alloc_province = { range_value = pripyat_area					tag_value = POL }
-		alloc_province = { range_value = volhynia_area					tag_value = POL }
-		alloc_province = { range_value = samogitia_area					tag_value = POL }
-		alloc_province = { range_value = west_prussia_area				tag_value = POL }
-		alloc_province = { range_value = lithuania_area					tag_value = POL }
+		alloc_capital_01 = { province_value = 257							tag_value_0 = POL tag_value_1 = PLC }
+		# 波兰
+		alloc_province_01 = { range_value = wielkopolska_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = malopolska_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = red_ruthenia_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = mazovia_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = central_poland_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = sandomierz_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = kuyavia_area					tag_value_0 = POL tag_value_1 = PLC }
+		# 鲁塞尼亚
+		alloc_province_01 = { range_value = podlasie_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = pripyat_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = volhynia_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = west_dniepr_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = east_dniepr_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = white_ruthenia_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = podolia_volhynia_area			tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = smolensk_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = minsk_area						tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = chernigov_area					tag_value_0 = POL tag_value_1 = PLC }
+		# 波罗的
+		alloc_province_01 = { range_value = samogitia_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = west_prussia_area				tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = lithuania_area					tag_value_0 = POL tag_value_1 = PLC }
+		alloc_province_01 = { range_value = east_prussia_area				tag_value_0 = POL tag_value_1 = PLC }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 保加利亚 -> BUL
 		name = my_province_own_BUL
-		alloc_release = { range_value = 4703 tag_value = BUL}
-		alloc_capital = { province_value = 4703 tag_value = BUL }
-		alloc_province = { range_value = wallachia_area					tag_value = BUL }
-		alloc_province = { range_value = moldavia_area					tag_value = BUL }
-		alloc_province = { range_value = bosnia_area					tag_value = BUL }
-		alloc_province = { range_value = serbia_area					tag_value = BUL }
-		alloc_province = { range_value = rascia_area					tag_value = BUL }
-		alloc_province = { range_value = bulgaria_area					tag_value = BUL }
-		alloc_province = { range_value = macedonia_area					tag_value = BUL }
-		alloc_province = { range_value = northern_greece_area			tag_value = BUL }
-		alloc_province = { range_value = morea_area						tag_value = BUL }
-		alloc_province = { range_value = thrace_area					tag_value = BUL }
-		alloc_province = { range_value = albania_area					tag_value = BUL }
-		alloc_province = { range_value = silistria_area					tag_value = BUL }
+		alloc_release = { range_value = 4703								tag_value = BUL}
+		alloc_capital = { province_value = 4703								tag_value = BUL }
+		# 巴尔干
+		alloc_province = { range_value = wallachia_area						tag_value = BUL }
+		alloc_province = { range_value = moldavia_area						tag_value = BUL }
+		alloc_province = { range_value = bosnia_area						tag_value = BUL }
+		alloc_province = { range_value = serbia_area						tag_value = BUL }
+		alloc_province = { range_value = rascia_area						tag_value = BUL }
+		alloc_province = { range_value = bulgaria_area						tag_value = BUL }
+		alloc_province = { range_value = macedonia_area						tag_value = BUL }
+		alloc_province = { range_value = northern_greece_area				tag_value = BUL }
+		alloc_province = { range_value = morea_area							tag_value = BUL }
+		alloc_province = { range_value = thrace_area						tag_value = BUL }
+		alloc_province = { range_value = albania_area						tag_value = BUL }
+		alloc_province = { range_value = silistria_area						tag_value = BUL }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 奥斯曼 TUR
 		name = my_province_own_TUR
-		alloc_capital = { province_value = 317 tag_value = TUR }
-		alloc_province = { range_value = anatolia_region				tag_value = TUR }
+		alloc_capital = { province_value = 317								tag_value = TUR }
+		alloc_province = { range_value = anatolia_region					tag_value = TUR }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 埃及 MAM -> EGY
 		name = my_province_own_EGY
 		# alloc_tag = { cur_tag = MAM new_tag = EGY }
-		alloc_capital = { province_value = 361 tag_value = MAM }
-		alloc_province = { range_value = egypt_region					tag_value = MAM }
+		alloc_capital_01 = { province_value = 361							tag_value_0 = MAM tag_value_1 = EGY }
+		alloc_province_01 = { range_value = egypt_region					tag_value_0 = MAM tag_value_1 = EGY }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 埃塞俄比亚 ETH
 		name = my_province_own_ETH
-		alloc_capital = { province_value = 1224 tag_value = ETH }
-		alloc_province = { range_value = horn_of_africa_region			tag_value = ETH }
+		alloc_capital = { province_value = 1224								tag_value = ETH }
+		alloc_province = { range_value = horn_of_africa_region				tag_value = ETH }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 阿拉伯 HED -> ARB
 		name = my_province_own_ARB
 		# alloc_tag = { cur_tag = HED new_tag = ARB }
-		alloc_capital = { province_value = 410 tag_value = HED }
-		alloc_province = { range_value = arabia_region					tag_value = HED }
-		alloc_province = { range_value = mashriq_region					tag_value = HED }
+		alloc_capital_01 = { province_value = 410							tag_value_0 = HED tag_value_1 = ARB }
+		alloc_province_01 = { range_value = arabia_region					tag_value_0 = HED tag_value_1 = ARB }
+		alloc_province_01 = { range_value = mashriq_region					tag_value_0 = HED tag_value_1 = ARB }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 波斯 -> PER
 		name = my_province_own_PER
-		force_alloc_capital = { province_value = 429 tag_value = PER }
-		alloc_province = { range_value = khorasan_region				tag_value = PER }
-		alloc_province = { range_value = persia_region					tag_value = PER }
+		force_alloc_capital = { province_value = 429						tag_value = PER }
+		alloc_province = { range_value = khorasan_region					tag_value = PER }
+		alloc_province = { range_value = persia_region						tag_value = PER }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 廷巴克图 TMB
 		name = my_province_own_TMB
-		alloc_capital = { province_value = 1132 tag_value = TMB }
-		alloc_province = { range_value = sahel_region					tag_value = TMB }
+		alloc_capital = { province_value = 1132								tag_value = TMB }
+		alloc_province = { range_value = sahel_region						tag_value = TMB }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 马里 MAL
 		name = my_province_own_MAL
-		alloc_capital = { province_value = 1124 tag_value = MAL }
-		alloc_province = { range_value = niger_region					tag_value = MAL }
+		alloc_capital = { province_value = 1124								tag_value = MAL }
+		alloc_province = { range_value = niger_region						tag_value = MAL }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 贝宁 BEN
 		name = my_province_own_BEN
-		alloc_capital = { province_value = 1147 tag_value = BEN }
-		alloc_province = { range_value = guinea_region					tag_value = BEN }
+		alloc_capital = { province_value = 1147								tag_value = BEN }
+		alloc_province = { range_value = guinea_region						tag_value = BEN }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 刚果 KON
 		name = my_province_own_KON
-		alloc_capital = { province_value = 1170 tag_value = KON }
-		alloc_province = { range_value = kongo_region					tag_value = KON }
+		alloc_capital = { province_value = 1170								tag_value = KON }
+		alloc_province = { range_value = kongo_region						tag_value = KON }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 基尔瓦 ZAN
 		name = my_province_own_ZAN
-		alloc_capital = { province_value = 1196 tag_value = ZAN }
-		alloc_province = { range_value = east_africa_region				tag_value = ZAN }
+		alloc_capital = { province_value = 1196								tag_value = ZAN }
+		alloc_province = { range_value = east_africa_region					tag_value = ZAN }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 基塔拉 BUG -> KIT
 		name = my_province_own_KIT
-		alloc_tag = { cur_tag = BUG new_tag = KIT }
-		alloc_capital = { province_value = 4064 tag_value = KIT }
-		alloc_province = { range_value = central_africa_region			tag_value = KIT }
+		# alloc_tag = { cur_tag = BUG new_tag = KIT }
+		alloc_capital_01 = { province_value = 4064							tag_value_0 = BUG tag_value_1 = KIT }
+		alloc_province_01 = { range_value = central_africa_region			tag_value_0 = BUG tag_value_1 = KIT }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 津巴布韦 ZIM -> GZI
 		name = my_province_own_GZI
 		# alloc_tag = { cur_tag = ZIM new_tag = GZI }
-		alloc_release = { range_value = 1184 tag_value = ZIM }
-		alloc_capital = { province_value = 1184 tag_value = ZIM }
-		alloc_province = { range_value = south_africa_region			tag_value = ZIM }
+		alloc_release = { range_value = 1184								tag_value = ZIM }
+		alloc_capital_01 = { province_value = 1184							tag_value_0 = ZIM tag_value_1 = GZI }
+		alloc_province_01 = { range_value = south_africa_region				tag_value_0 = ZIM tag_value_1 = GZI }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 西伯利亚 -> SIB
 		name = my_province_own_SIB
-		alloc_release = { range_value = 1075 tag_value = SIB}
-		alloc_capital = { province_value = 1060 tag_value = SIB }
-		alloc_province = { range_value = west_siberia_region			tag_value = SIB }
-		alloc_province = { range_value = east_siberia_region			tag_value = SIB }
+		alloc_release = { range_value = 1075								tag_value = SIB}
+		alloc_capital = { province_value = 1060								tag_value = SIB }
+		alloc_province = { range_value = west_siberia_region				tag_value = SIB }
+		alloc_province = { range_value = east_siberia_region				tag_value = SIB }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 哈萨克 -> KZH
 		name = my_province_own_KZH
-		alloc_release = { range_value = 456 tag_value = KZH }
-		alloc_capital = { province_value = 454 tag_value = KZH }
-		alloc_province = { range_value = nogai_area						tag_value = KZH }
-		alloc_province = { range_value = transcaspia_area				tag_value = KZH }
-		alloc_province = { range_value = transoxiana_area				tag_value = KZH }
-		alloc_province = { range_value = kazakhstan_area				tag_value = KZH }
-		alloc_province = { range_value = balchasj_area					tag_value = KZH }
-		alloc_province = { range_value = khiva_area						tag_value = KZH }
-		alloc_province = { range_value = ferghana_area					tag_value = KZH }
-		alloc_province = { range_value = arys_area						tag_value = KZH }
-		alloc_province = { range_value = lower_yik_area					tag_value = KZH }
-		alloc_province = { range_value = syr_darya_area					tag_value = KZH }
-		alloc_province = { range_value = kyzylkum_area					tag_value = KZH }
-		alloc_province = { range_value = termez_area					tag_value = KZH }
+		alloc_release = { range_value = 456									tag_value = KZH }
+		alloc_capital = { province_value = 454								tag_value = KZH }
+		# 中亚
+		alloc_province = { range_value = nogai_area							tag_value = KZH }
+		alloc_province = { range_value = transcaspia_area					tag_value = KZH }
+		alloc_province = { range_value = transoxiana_area					tag_value = KZH }
+		alloc_province = { range_value = kazakhstan_area					tag_value = KZH }
+		alloc_province = { range_value = balchasj_area						tag_value = KZH }
+		alloc_province = { range_value = khiva_area							tag_value = KZH }
+		alloc_province = { range_value = ferghana_area						tag_value = KZH }
+		alloc_province = { range_value = arys_area							tag_value = KZH }
+		alloc_province = { range_value = lower_yik_area						tag_value = KZH }
+		alloc_province = { range_value = syr_darya_area						tag_value = KZH }
+		alloc_province = { range_value = kyzylkum_area						tag_value = KZH }
+		alloc_province = { range_value = termez_area						tag_value = KZH }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 大清 MJZ -> QNG
 		name = my_province_own_QNG
 		# alloc_tag = { cur_tag = MJZ new_tag = QNG }
-		alloc_capital = { province_value = 1816 tag_value = MJZ }
-		alloc_province = { range_value = manchuria_region				tag_value = MJZ }
-		alloc_province = { range_value = mongolia_region				tag_value = MJZ }
-		alloc_province = { range_value = tibet_region					tag_value = MJZ }
-		alloc_province = { range_value = north_china_region				tag_value = MJZ }
-		alloc_province = { range_value = xinan_region					tag_value = MJZ }
-		alloc_province = { range_value = south_china_region				tag_value = MJZ }
-		alloc_province = { range_value = jetysuu_area					tag_value = MJZ }
-		alloc_province = { range_value = kashgaria_area					tag_value = MJZ }
-		alloc_province = { range_value = tarim_basin_area				tag_value = MJZ }
-		alloc_province = { range_value = shanshan_area					tag_value = MJZ }
+		alloc_capital_01 = { province_value = 1816							tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = manchuria_region				tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = mongolia_region					tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = tibet_region					tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = north_china_region				tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = xinan_region					tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = south_china_region				tag_value_0 = MJZ tag_value_1 = QNG }
+		# 中亚
+		alloc_province_01 = { range_value = jetysuu_area					tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = kashgaria_area					tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = tarim_basin_area				tag_value_0 = MJZ tag_value_1 = QNG }
+		alloc_province_01 = { range_value = shanshan_area					tag_value_0 = MJZ tag_value_1 = QNG }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 日本 ASK -> JAP
 		name = my_province_own_JAP
 		# alloc_tag = { cur_tag = ASK new_tag = JAP }
-		alloc_capital = { province_value = 1020 tag_value = JAP }
-		alloc_province = { range_value = japan_region					tag_value = JAP }
-		alloc_province = { range_value = korea_region					tag_value = JAP }
+		alloc_capital_01 = { province_value = 1020							tag_value_0 = ASK tag_value_1 = JAP }
+		alloc_province_01 = { range_value = japan_region					tag_value_0 = ASK tag_value_1 = JAP }
+		alloc_province_01 = { range_value = korea_region					tag_value_0 = ASK tag_value_1 = JAP }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 莫卧儿 TIM -> MUG
 		name = my_province_own_MUG
 		# alloc_tag = { cur_tag = TIM new_tag = MUG }
-		alloc_capital = { province_value = 524 tag_value = TIM }
-		alloc_province = { range_value = hindusthan_region				tag_value = TIM }
-		alloc_province = { range_value = bengal_region					tag_value = TIM }
+		if = {
+			limit = { TIM = { exists = no } MUG = { exists = no } }
+			force_alloc_capital = { province_value = 524					tag_value = TIM }
+		}
+		else_if = {
+			limit = { exists = TIM }
+			force_alloc_capital = { province_value = 524					tag_value = TIM }
+		}
+		else_if = {
+			limit = { exists = MUG }
+			force_alloc_capital = { province_value = 524					tag_value = MUG }
+		}
+		alloc_capital_01 = { province_value = 524							tag_value_0 = TIM tag_value_1 = MUG }
+		alloc_province_01 = { range_value = hindusthan_region				tag_value_0 = TIM tag_value_1 = MUG }
+		alloc_province_01 = { range_value = bengal_region					tag_value_0 = TIM tag_value_1 = MUG }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 婆罗多 VIJ -> BHA
 		name = my_province_own_BHA
 		# alloc_tag = { cur_tag = VIJ new_tag = BHA }
-		# # alloc_capital = { province_value = 543 tag_value = BHA }
-		# # alloc_province = { range_value = west_india_region					tag_value = BHA }
-		# # alloc_province = { range_value = deccan_region						tag_value = BHA }
-		# # alloc_province = { range_value = coromandel_region					tag_value = BHA }
+		alloc_capital_01 = { province_value = 543							tag_value_0 = VIJ tag_value_1 = BHA }
+		alloc_province_01 = { range_value = west_india_region				tag_value_0 = VIJ tag_value_1 = BHA }
+		alloc_province_01 = { range_value = deccan_region					tag_value_0 = VIJ tag_value_1 = BHA }
+		alloc_province_01 = { range_value = coromandel_region				tag_value_0 = VIJ tag_value_1 = BHA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 阿瓦 AVA
 		name = my_province_own_AVA
-		alloc_capital = { province_value = 584 tag_value = AVA }
+		alloc_capital = { province_value = 584								value = AVA }
 		alloc_province = { range_value = burma_region						tag_value = AVA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 大越 DAI
 		name = my_province_own_DAI
-		alloc_capital = { province_value = 613 tag_value = DAI }
+		alloc_capital = { province_value = 613								tag_value = DAI }
+		# 印度支那
 		alloc_province = { range_value = vietnam_area						tag_value = DAI }
 		alloc_province = { range_value = north_laos_area					tag_value = DAI }
 		alloc_province = { range_value = cambodia_area						tag_value = DAI }
@@ -566,50 +650,54 @@ country_event = {
 	}
 	option = { # 阿瑜陀耶 AYU
 		name = my_province_own_AYU
-		alloc_capital = { province_value = 600 tag_value = AYU }
-		alloc_province = { range_value = central_thai_area						tag_value = AYU }
-		alloc_province = { range_value = northern_thai_area						tag_value = AYU }
-		alloc_province = { range_value = khorat_area							tag_value = AYU }
-		alloc_province = { range_value = sukhothai_area							tag_value = AYU }
-		alloc_province = { range_value = tenasserim_area						tag_value = AYU }
-		alloc_province = { range_value = north_tenasserim_area					tag_value = AYU }
+		alloc_capital = { province_value = 600								tag_value = AYU }
+		# 印度支那
+		alloc_province = { range_value = central_thai_area					tag_value = AYU }
+		alloc_province = { range_value = northern_thai_area					tag_value = AYU }
+		alloc_province = { range_value = khorat_area						tag_value = AYU }
+		alloc_province = { range_value = sukhothai_area						tag_value = AYU }
+		# 马来亚
+		alloc_province = { range_value = tenasserim_area					tag_value = AYU }
+		alloc_province = { range_value = north_tenasserim_area				tag_value = AYU }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 马来亚 MLC -> MSA
 		name = my_province_own_MSA
 		# alloc_tag = { cur_tag = MLC new_tag = MSA }
-		alloc_capital = { province_value = 596 tag_value = MLC }
-		alloc_province = { range_value = indonesia_region						tag_value = MLC }
-		alloc_province = { range_value = north_sumatra_area						tag_value = MLC }
-		alloc_province = { range_value = central_sumatra_area					tag_value = MLC }
-		alloc_province = { range_value = south_sumatra_area						tag_value = MLC }
-		alloc_province = { range_value = jambi_area								tag_value = MLC }
-		alloc_province = { range_value = malaya_area							tag_value = MLC }
-		alloc_province = { range_value = johor_area								tag_value = MLC }
-		alloc_province = { range_value = north_malaya_area						tag_value = MLC }
-		alloc_province = { range_value = malacca_area							tag_value = MLC }
-		alloc_province = { range_value = batak_area								tag_value = MLC }
-		alloc_province = { range_value = minangkabau_area						tag_value = MLC }
-		alloc_province = { range_value = indian_ocean_islands_area				tag_value = MLC }
+		alloc_capital_01 = { province_value = 596							tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = indonesia_region				tag_value_0 = MLC tag_value_1 = MSA }
+		# 马来亚
+		alloc_province_01 = { range_value = north_sumatra_area				tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = central_sumatra_area			tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = south_sumatra_area				tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = jambi_area						tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = malaya_area						tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = johor_area						tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = north_malaya_area				tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = malacca_area					tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = batak_area						tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = minangkabau_area				tag_value_0 = MLC tag_value_1 = MSA }
+		alloc_province_01 = { range_value = indian_ocean_islands_area		tag_value_0 = MLC tag_value_1 = MSA }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 武端 BTU
 		name = my_province_own_BTU
-		alloc_capital = { province_value = 2702 tag_value = BTU }
-		alloc_province = { range_value = moluccas_region						tag_value = BTU }
+		alloc_capital = { province_value = 2702								tag_value = BTU }
+		alloc_province = { range_value = moluccas_region					tag_value = BTU }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 夏威夷 HAW -> UHW
 		name = my_province_own_UHW
 		# alloc_tag = { cur_tag = HAW new_tag = UHW }
-		alloc_capital = { province_value = 4935 tag_value = HAW }
-		alloc_province = { range_value = polynesia_area							tag_value = HAW }
-		alloc_province = { range_value = micronesia_area						tag_value = HAW }
-		alloc_province = { range_value = west_micronesia_area					tag_value = HAW }
-		alloc_province = { range_value = melanesia_area							tag_value = HAW }
-		alloc_province = { range_value = fiji_area								tag_value = HAW }
-		alloc_province = { range_value = northern_polynesia_area				tag_value = HAW }
-		alloc_province = { range_value = eastern_polynesia_area					tag_value = HAW }
+		alloc_capital_01 = { province_value = 4935							tag_value_0 = HAW tag_value_1 = UHW }
+		# 大洋洲
+		alloc_province_01 = { range_value = polynesia_area					tag_value_0 = HAW tag_value_1 = UHW }
+		alloc_province_01 = { range_value = micronesia_area					tag_value_0 = HAW tag_value_1 = UHW }
+		alloc_province_01 = { range_value = west_micronesia_area			tag_value_0 = HAW tag_value_1 = UHW }
+		alloc_province_01 = { range_value = melanesia_area					tag_value_0 = HAW tag_value_1 = UHW }
+		alloc_province_01 = { range_value = fiji_area						tag_value_0 = HAW tag_value_1 = UHW }
+		alloc_province_01 = { range_value = northern_polynesia_area			tag_value_0 = HAW tag_value_1 = UHW }
+		alloc_province_01 = { range_value = eastern_polynesia_area			tag_value_0 = HAW tag_value_1 = UHW }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 蒙古 KHA
@@ -715,54 +803,59 @@ country_event = {
 		# alloc_march = { main_tag = QNG subject_tag = UHW }
 		ai_chance = { factor = 0 }
 	}
-	# option = { # 神罗国家
-	# 	name = my_country_emperor
-	# 	alloc_emperor = { tag_value = FRA }			# 获得神罗皇帝地位
-	# 	alloc_elector = { tag_value = FRA }			# 授予或取消选帝侯地位
-	# 	alloc_march = { main_tag = FRA subject_tag = TUN }
-	# 	alloc_march = { main_tag = FRA subject_tag = SPA }
-	# 	alloc_march = { main_tag = FRA subject_tag = GBR }
-	# 	alloc_march = { main_tag = FRA subject_tag = ITA }
-	# 	alloc_march = { main_tag = FRA subject_tag = SWA }
-	# 	alloc_march = { main_tag = FRA subject_tag = HAN }
-	# 	alloc_march = { main_tag = FRA subject_tag = NED }
-	# 	alloc_march = { main_tag = RUS subject_tag = TUR }
-	# 	alloc_march = { main_tag = RUS subject_tag = BUL }
-	# 	alloc_march = { main_tag = RUS subject_tag = SCA }
-	# 	alloc_march = { main_tag = RUS subject_tag = PLC }
-	# 	alloc_march = { main_tag = RUS subject_tag = PRU }
-	# 	alloc_march = { main_tag = RUS subject_tag = AUH }
-	# 	# alloc_tributary = { main_tag = QNG subject_tag = RUS }
+	option = { # 神罗国家
+		name = my_country_emperor
+		alloc_emperor = { tag_value = FRA }			# 获得神罗皇帝地位
+		ai_chance = { factor = 0 }
+	}
+	option = { # 神罗国家
+		name = my_country_emperor_march
+		alloc_emperor = { tag_value = FRA }			# 获得神罗皇帝地位
+		alloc_elector = { tag_value = FRA }			# 授予或取消选帝侯地位
+		alloc_march = { main_tag = FRA subject_tag = TUN }
+		alloc_march = { main_tag = FRA subject_tag = SPA }
+		alloc_march = { main_tag = FRA subject_tag = GBR }
+		alloc_march = { main_tag = FRA subject_tag = ITA }
+		alloc_march = { main_tag = FRA subject_tag = SWA }
+		alloc_march = { main_tag = FRA subject_tag = HAN }
+		alloc_march = { main_tag = FRA subject_tag = NED }
+		alloc_march = { main_tag = RUS subject_tag = TUR }
+		alloc_march = { main_tag = RUS subject_tag = BUL }
+		alloc_march = { main_tag = RUS subject_tag = SCA }
+		alloc_march = { main_tag = RUS subject_tag = PLC }
+		alloc_march = { main_tag = RUS subject_tag = PRU }
+		alloc_march = { main_tag = RUS subject_tag = AUH }
+		# alloc_tributary = { main_tag = QNG subject_tag = RUS }
 
-	# 	if = {
-	# 		limit = {
-	# 			hre_religion = catholic				# 神罗宗教
-	# 		}
-	# 		cancel_all_elector = { tag_hold = FRA }
-	# 		alloc_elector = { tag_value = SPA }
-	# 		alloc_elector = { tag_value = ITA }
-	# 		alloc_elector = { tag_value = SWA }
-	# 		alloc_elector = { tag_value = AUH }
-	# 		alloc_elector = { tag_value = PLC }
-	# 		# 非历史天主教国家
-	# 		alloc_elector = { tag_value = GBR }
-	# 	}
-	# 	else_if = {
-	# 		limit = {
-	# 			hre_religion_locked = no			# 神罗宗教锁定
-	# 			hre_religion_treaty = yes			# 神罗宗教条约
-	# 		}
-	# 		cancel_all_elector = { tag_hold = FRA }
-	# 	 	alloc_elector = { tag_value = RUS }
-	# 	 	alloc_elector = { tag_value = PRU }
-	# 	 	alloc_elector = { tag_value = NED }
-	# 	 	alloc_elector = { tag_value = GBR }
-	# 		# 非历史其他宗教国家
-	# 	 	alloc_elector = { tag_value = SPA }
-	# 	 	alloc_elector = { tag_value = ITA }
-	# 	}
-	# 	ai_chance = { factor = 0 }
-	# }
+		if = {
+			limit = {
+				hre_religion = catholic				# 神罗宗教
+			}
+			cancel_all_elector = { tag_hold = FRA }
+			alloc_elector = { tag_value = SPA }
+			alloc_elector = { tag_value = ITA }
+			alloc_elector = { tag_value = SWA }
+			alloc_elector = { tag_value = AUH }
+			alloc_elector = { tag_value = PLC }
+			# 非历史天主教国家
+			alloc_elector = { tag_value = GBR }
+		}
+		else_if = {
+			limit = {
+				hre_religion_locked = no			# 神罗宗教锁定
+				hre_religion_treaty = yes			# 神罗宗教条约
+			}
+			cancel_all_elector = { tag_hold = FRA }
+		 	alloc_elector = { tag_value = RUS }
+		 	alloc_elector = { tag_value = PRU }
+		 	alloc_elector = { tag_value = NED }
+		 	alloc_elector = { tag_value = GBR }
+			# 非历史其他宗教国家
+		 	alloc_elector = { tag_value = SPA }
+		 	alloc_elector = { tag_value = ITA }
+		}
+		ai_chance = { factor = 0 }
+	}
 	option = { # 神罗省份
 		name = my_province_emperor
 		europe = {											# 大陆
@@ -790,11 +883,11 @@ country_event = {
 		alloc_my_defender_of_faith = { tag_value = FRA religion_value = catholic }
 		ai_chance = { factor = 0 }
 	}
-	# option = { # 教监
-	# 	name = my_country_papal_controller
-	# 	alloc_papal_controller = { tag_value = FRA }
-	# 	ai_chance = { factor = 0 }
-	# }
+	option = { # 教监
+		name = my_country_papal_controller
+		alloc_papal_controller = { tag_value = FRA }
+		ai_chance = { factor = 0 }
+	}
 	# option = { # 改革呼声
 	# 	name = my_add_reform_desire
 	# 	add_reform_desire = 0.5

@@ -216,6 +216,17 @@ alloc_colonial_province = {
 	}
 }
 
+alloc_province_01 = {
+	alloc_province = {
+		range_value = $range_value$
+		tag_value = $tag_value_0$
+	}
+	alloc_province = {
+		range_value = $range_value$
+		tag_value = $tag_value_1$
+	}
+}
+
 alloc_province = {
 	$range_value$ = {
 		if = {
@@ -256,6 +267,17 @@ force_alloc_province = {
 			}
 			cede_province = $tag_value$
 		}
+	}
+}
+
+alloc_capital_01 = {
+	alloc_capital = {
+		province_value = $province_value$
+		tag_value = $tag_value_0$
+	}
+	alloc_capital = {
+		province_value = $province_value$
+		tag_value = $tag_value_1$
 	}
 }
 

@@ -58,6 +58,7 @@
 
  my_emperor_of_china:0 "emperor of china"
  my_country_emperor:0 "country emperor"
+ my_country_emperor_march:0 "country emperor & march"
  my_province_emperor:0 "province emperor"
  my_defender_of_faith:0 "defender of faith"
  my_country_papal_controller:0 "country papal controller"
@@ -95,6 +96,8 @@
  my_province_own_HAN:0 "province own BRE -> HAN"
  my_province_own_TUN:0 "province own ______ TUN"
  my_province_own_PRU:0 "province own BRA -> PRU"
+ my_province_own_SWI:0 "province own ______ SWI"
+ my_province_own_GER:0 "province own BRA -> GER"
  my_province_own_SCA:0 "province own SWE -> SCA"
  my_province_own_AUH:0 "province own HAB -> AUH"
  my_province_own_RUS:0 "province own MOS -> RUS"
