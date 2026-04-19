@@ -401,6 +401,8 @@ country_event = {
 	option = { # 俄罗斯 MOS -> RUS
 		name = my_province_own_RUS
 		# alloc_tag = { cur_tag = MOS new_tag = RUS }
+		alloc_release = { range_value = 295									tag_value = MOS }
+		alloc_release = { range_value = 295									tag_value = RUS }
 		alloc_capital_01 = { province_value = 295							tag_value_0 = MOS tag_value_1 = RUS }
 		alloc_province_01 = { range_value = russia_region					tag_value_0 = MOS tag_value_1 = RUS }
 		alloc_province_01 = { range_value = ural_region						tag_value_0 = MOS tag_value_1 = RUS }
@@ -434,12 +436,8 @@ country_event = {
 		alloc_province_01 = { range_value = pripyat_area					tag_value_0 = POL tag_value_1 = PLC }
 		alloc_province_01 = { range_value = volhynia_area					tag_value_0 = POL tag_value_1 = PLC }
 		alloc_province_01 = { range_value = west_dniepr_area				tag_value_0 = POL tag_value_1 = PLC }
-		alloc_province_01 = { range_value = east_dniepr_area				tag_value_0 = POL tag_value_1 = PLC }
-		alloc_province_01 = { range_value = white_ruthenia_area				tag_value_0 = POL tag_value_1 = PLC }
 		alloc_province_01 = { range_value = podolia_volhynia_area			tag_value_0 = POL tag_value_1 = PLC }
-		alloc_province_01 = { range_value = smolensk_area					tag_value_0 = POL tag_value_1 = PLC }
 		alloc_province_01 = { range_value = minsk_area						tag_value_0 = POL tag_value_1 = PLC }
-		alloc_province_01 = { range_value = chernigov_area					tag_value_0 = POL tag_value_1 = PLC }
 		# 波罗的
 		alloc_province_01 = { range_value = samogitia_area					tag_value_0 = POL tag_value_1 = PLC }
 		alloc_province_01 = { range_value = west_prussia_area				tag_value_0 = POL tag_value_1 = PLC }
@@ -449,7 +447,7 @@ country_event = {
 	}
 	option = { # 保加利亚 -> BUL
 		name = my_province_own_BUL
-		alloc_release = { range_value = 4703								tag_value = BUL}
+		alloc_release = { range_value = 4703								tag_value = BUL }
 		alloc_capital = { province_value = 4703								tag_value = BUL }
 		# 巴尔干
 		alloc_province = { range_value = wallachia_area						tag_value = BUL }
@@ -470,6 +468,25 @@ country_event = {
 		name = my_province_own_TUR
 		alloc_capital = { province_value = 317								tag_value = TUR }
 		alloc_province = { range_value = anatolia_region					tag_value = TUR }
+		ai_chance = { factor = 0 }
+	}
+	option = { # 拜占庭 BYZ
+		name = my_province_own_BYZ
+		force_alloc_capital = { province_value = 151						tag_value = BYZ }
+		alloc_province = { range_value = anatolia_region					tag_value = BYZ }
+		# 巴尔干
+		alloc_province = { range_value = wallachia_area						tag_value = BYZ }
+		alloc_province = { range_value = moldavia_area						tag_value = BYZ }
+		alloc_province = { range_value = bosnia_area						tag_value = BYZ }
+		alloc_province = { range_value = serbia_area						tag_value = BYZ }
+		alloc_province = { range_value = rascia_area						tag_value = BYZ }
+		alloc_province = { range_value = bulgaria_area						tag_value = BYZ }
+		alloc_province = { range_value = macedonia_area						tag_value = BYZ }
+		alloc_province = { range_value = northern_greece_area				tag_value = BYZ }
+		alloc_province = { range_value = morea_area							tag_value = BYZ }
+		alloc_province = { range_value = thrace_area						tag_value = BYZ }
+		alloc_province = { range_value = albania_area						tag_value = BYZ }
+		alloc_province = { range_value = silistria_area						tag_value = BYZ }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 埃及 MAM -> EGY
@@ -493,11 +510,27 @@ country_event = {
 		alloc_province_01 = { range_value = mashriq_region					tag_value_0 = HED tag_value_1 = ARB }
 		ai_chance = { factor = 0 }
 	}
+	option = { # 阿拉伯 EGY -> ARB
+		name = my_province_own_AR0
+		# alloc_tag = { cur_tag = EGY new_tag = ARB }
+		alloc_capital_01 = { province_value = 361							tag_value_0 = EGY tag_value_1 = ARB }
+		alloc_province_01 = { range_value = egypt_region					tag_value_0 = EGY tag_value_1 = ARB }
+		alloc_province_01 = { range_value = arabia_region					tag_value_0 = EGY tag_value_1 = ARB }
+		alloc_province_01 = { range_value = mashriq_region					tag_value_0 = EGY tag_value_1 = ARB }
+		ai_chance = { factor = 0 }
+	}
 	option = { # 波斯 -> PER
 		name = my_province_own_PER
 		force_alloc_capital = { province_value = 429						tag_value = PER }
 		alloc_province = { range_value = khorasan_region					tag_value = PER }
 		alloc_province = { range_value = persia_region						tag_value = PER }
+		ai_chance = { factor = 0 }
+	}
+	option = { # 阿兰沙赫尔 ERS -> PER
+		name = my_province_own_ERS
+		force_alloc_capital = { province_value = 429						tag_value = ERS }
+		alloc_province = { range_value = khorasan_region					tag_value = ERS }
+		alloc_province = { range_value = persia_region						tag_value = ERS }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 廷巴克图 TMB
@@ -512,10 +545,22 @@ country_event = {
 		alloc_province = { range_value = niger_region						tag_value = MAL }
 		ai_chance = { factor = 0 }
 	}
+	option = { # 孔 KGN
+		name = my_province_own_KNG
+		alloc_capital = { province_value = 1124								tag_value = KNG }
+		alloc_province = { range_value = niger_region						tag_value = KNG }
+		ai_chance = { factor = 0 }
+	}
 	option = { # 贝宁 BEN
 		name = my_province_own_BEN
 		alloc_capital = { province_value = 1147								tag_value = BEN }
 		alloc_province = { range_value = guinea_region						tag_value = BEN }
+		ai_chance = { factor = 0 }
+	}
+	option = { # 豪萨 HAU
+		name = my_province_own_HAU
+		alloc_capital = { province_value = 1147								tag_value = HAU }
+		alloc_province = { range_value = guinea_region						tag_value = HAU }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 刚果 KON
@@ -975,6 +1020,8 @@ country_event = {
 		alloc_country_province_religion = { tag_value = GBR religion_value = anglican }
 		# 东正教
 		alloc_country_province_religion = { tag_value = C00 religion_value = orthodox }
+		# 科普特正教
+		alloc_country_province_religion = { tag_value = ETH religion_value = coptic }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 保存省份宗教
@@ -1206,49 +1253,49 @@ country_event = {
 	# 	# alloc_permanent_claim = { tag_value = FRA range_value = italy_region }
 	# 	ai_chance = { factor = 0 }
 	# }
-	# option = { # 清空叛军
-	# 	name = my_clear_rebels
-	# 	every_country = {
-	# 		if = {
-	# 			limit = {
-	# 				num_of_rebel_armies = 1
-	# 				NOT = {
-	# 					tag = REB # 叛军
-	# 					tag = PIR # 海盗
-	# 					tag = NAT # 土著
-	# 				}
-	# 			}
-	# 			every_owned_province = {
-	# 				if = {
-	# 					limit = {
-	# 						is_city = yes
-	# 						OR = {
-	# 							units_in_province = REB
-	# 							units_in_province = PIR
-	# 							units_in_province = NAT
-	# 						}
-	# 					}
-	# 					clear_rebels = yes		# 清除当前作用域省份的所有叛军	
-	# 				}
-	# 				if = {
-	# 					limit = {
-	# 						is_city = yes
-	# 						NOT = {
-	# 							controlled_by = PREV
-	# 						}
-	# 						OR = {
-	# 							controlled_by = REB
-	# 							controlled_by = PIR
-	# 							controlled_by = NAT
-	# 						}
-	# 					}
-	# 					change_controller = PREV
-	# 				}
-	# 			}
-	# 		}
-	# 	}
-	# 	ai_chance = { factor = 0 }
-	# }
+	option = { # 清空叛军
+		name = my_clear_rebels
+		every_country = {
+			if = {
+				limit = {
+					num_of_rebel_armies = 1
+					NOT = {
+						tag = REB # 叛军
+						tag = PIR # 海盗
+						tag = NAT # 土著
+					}
+				}
+				every_owned_province = {
+					if = {
+						limit = {
+							is_city = yes
+							OR = {
+								units_in_province = REB
+								units_in_province = PIR
+								units_in_province = NAT
+							}
+						}
+						clear_rebels = yes		# 清除当前作用域省份的所有叛军	
+					}
+					if = {
+						limit = {
+							is_city = yes
+							NOT = {
+								controlled_by = PREV
+							}
+							OR = {
+								controlled_by = REB
+								controlled_by = PIR
+								controlled_by = NAT
+							}
+						}
+						change_controller = PREV
+					}
+				}
+			}
+		}
+		ai_chance = { factor = 0 }
+	}
 	# option = { # 和平条约
 	# 	name = my_truce
 	# 	every_country = {
@@ -1286,33 +1333,33 @@ country_event = {
 	# 	}
 	# 	ai_chance = { factor = 0 }
 	# }
-	# option = { # 包围网
-	# 	name = my_coalition_against
-	# 	every_country = {
-	# 		if = {
-	# 			limit = {
-	# 				NOT = {
-	# 					tag = REB
-	# 					tag = PIR
-	# 					tag = NAT
-	# 					tag = ROOT
-	# 					march_of = ROOT
-	# 					vassal_of = ROOT
-	# 					junior_union_with = ROOT
-	# 					is_colonial_nation_of = ROOT
-	# 				}
-	# 			}
-	# 			form_coalition_against = ROOT	# 在指定作用域国家创建或加入一个包围网联盟
-	# 		}
-	# 	}
-	# 	ai_chance = { factor = 0 }
-	# }
-	option = { # 作弊
-		name = my_cheat
-		# swap_free_idea_group	# 为当前作用域检测国家理念是否相符，若不符则重置为正确的国家理念
-		# add_estate_loyalty = { estate = estate_janissaries loyalty = 100 }
+	option = { # 包围网
+		name = my_coalition_against
+		every_country = {
+			if = {
+				limit = {
+					NOT = {
+						tag = REB
+						tag = PIR
+						tag = NAT
+						tag = ROOT
+						march_of = ROOT
+						vassal_of = ROOT
+						junior_union_with = ROOT
+						is_colonial_nation_of = ROOT
+					}
+				}
+				form_coalition_against = ROOT	# 在指定作用域国家创建或加入一个包围网联盟
+			}
+		}
 		ai_chance = { factor = 0 }
 	}
+	# option = { # 作弊
+	# 	name = my_cheat
+	# 	# swap_free_idea_group	# 为当前作用域检测国家理念是否相符，若不符则重置为正确的国家理念
+	# 	# add_estate_loyalty = { estate = estate_janissaries loyalty = 100 }
+	# 	ai_chance = { factor = 0 }
+	# }
 	option = { # 关闭
 		name = my_close
 		ai_chance = { factor = 100 }

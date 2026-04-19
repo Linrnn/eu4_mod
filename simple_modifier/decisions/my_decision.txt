@@ -553,17 +553,18 @@ country_decisions = {
 	# 	}
 	# }
 
-	# set_religion = {
-	# 	major = yes
-	# 	effect = {
-	# 		country_event = {
-	# 			id = my_event.2
-	# 		}
-	# 	}
-	# 	ai_will_do = {
-	# 		factor = 0
-	# 	}
-	# }
+	set_religion = {
+		major = yes
+		color = { 60 179 113 }
+		effect = {
+			country_event = {
+				id = my_event.2
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
 	# set_tax_production_manpower = {
 	# 	major = yes
 	# 	effect = {
