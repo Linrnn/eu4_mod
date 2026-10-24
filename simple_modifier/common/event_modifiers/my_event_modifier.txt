@@ -10,32 +10,33 @@ my_monomer_modifier = {
 	possible_dip_policy = 70					# 修改外交政策槽位数量
 	free_mil_policy = 65						# 修改可用的军事政策数量
 	possible_mil_policy = 65					# 修改军事政策槽位数量
-	all_estate_possible_privileges = 4			# 本国 所有阶层的特权槽
-	global_supply_limit_modifier = 10			# 修改省份的补给上限
+	all_estate_possible_privileges = 5			# 本国 所有阶层的特权槽
+	# diplomatic_upkeep = 15					# 外交关系数量
+	# global_supply_limit_modifier = 10			# 修改省份的补给上限
+	# global_colonial_growth = 1000				# 全局移民增长
 	# possible_policy = 20						# 修改所有政策槽位的数量
 	# free_policy = 20 							# 修改所有免费策略的数量
 	# idea_cost = -0.75							# 开启理念所需花费的君主点数
 	# colonists = 30							# 殖民队数量
-	# diplomatic_upkeep = 10					# 外交关系数量
 	# missionaries = 5							# 传教士数量
-	#imperial_mandate = 0.5						# 月度天命值：中华帝国专用
-	#max_absolutism = 50						# 最大专制度上限
-	#free_leader_pool = 10						# 不需付出额外军事点数来维持的将领数量
-	#years_of_nationalism = -10					# 征服省份造成的分离主义基础值
-	#allowed_num_of_buildings = 5				# 当地可建筑格子上限
+	# imperial_mandate = 0.5					# 月度天命值：中华帝国专用
+	# max_absolutism = 50						# 最大专制度上限
+	# free_leader_pool = 10						# 不需付出额外军事点数来维持的将领数量
+	# years_of_nationalism = -10				# 征服省份造成的分离主义基础值
+	# allowed_num_of_buildings = 5				# 当地可建筑格子上限
 
 	# 乘法
 	# province_warscore_cost = -20				# 省份战争分数花费：割取敌方省份战争分数花费
-	#culture_conversion_cost = -12				# 转化省份文化的外交点数花费
-	#build_cost = -10							# 建筑花费
-	#development_cost = -0.1					# 提升发展度花费
-	#build_time = -1.5							# 建筑时间
-	#core_creation = -1.5						# 建造核心花费
-	#colonist_placement_chance = 0.25			# 殖民过程中移民的安置概率，只在殖民过程中起效
-	#global_institution_spread = 0.1			# 全局思潮传播速度
+	# culture_conversion_cost = -12				# 转化省份文化的外交点数花费
+	# build_cost = -10							# 建筑花费
+	# development_cost = -0.1					# 提升发展度花费
+	# build_time = -1.5							# 建筑时间
+	# core_creation = -1.5						# 建造核心花费
+	# colonist_placement_chance = 0.25			# 殖民几率
+	# global_institution_spread = 0.1			# 全局思潮传播速度
 
 	# 恒定
-	#can_colony_boost_development = yes 		# 完成殖民的省份生产、税收、人力都+1
+	# can_colony_boost_development = yes 		# 完成殖民的省份生产、税收、人力都+1
 
 	# 单位
 	can_recruit_revolutionary_guards = yes		# 允许招募革命卫队：国家修正

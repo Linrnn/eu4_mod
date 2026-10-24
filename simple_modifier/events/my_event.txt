@@ -1,6 +1,6 @@
 namespace = my_event
 
-country_event = {
+country_event = { # get thing
 	id = my_event.1
 	title = my_event_1_title
 	desc = my_event_1_desc
@@ -117,7 +117,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 修改宗教
 	id = my_event.2
 	is_triggered_only = yes
 
@@ -157,7 +157,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # set province
 	id = my_event.3
 	title = my_event_3_title
 	desc = my_event_3_desc
@@ -362,6 +362,44 @@ country_event = {
 		alloc_province_01 = { range_value = alsace_area						tag_value_0 = BRA tag_value_1 = GER }
 		ai_chance = { factor = 0 }
 	}
+	option = { # 德意志 PRU -> GER
+		name = my_province_own_GER_0
+		# alloc_tag = { cur_tag = PRU new_tag = GER }
+		alloc_capital_01 = { province_value = 50							tag_value_0 = PRU tag_value_1 = GER }
+		# 北德意志
+		alloc_province_01 = { range_value = south_saxony_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = northern_saxony_area			tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = thuringia_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = neumark_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = mittelmark_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = vorpommern_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = hinter_pommern_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = mecklenburg_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = lusatia_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = north_rhine_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = lower_rhineland_area			tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = westphalia_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = north_westphalia_area			tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = hesse_area						tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = lower_saxony_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = weser_area						tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = holstein_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = braunschweig_area				tag_value_0 = PRU tag_value_1 = GER }
+		# 波兰
+		alloc_province_01 = { range_value = silesia_area					tag_value_0 = PRU tag_value_1 = GER }
+		# 南德意志
+		alloc_province_01 = { range_value = lower_bavaria_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_bavaria_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = east_bavaria_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = franconia_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_franconia_area			tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = lower_swabia_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_swabia_area				tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = upper_rhineland_area			tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = palatinate_area					tag_value_0 = PRU tag_value_1 = GER }
+		alloc_province_01 = { range_value = alsace_area						tag_value_0 = PRU tag_value_1 = GER }
+		ai_chance = { factor = 0 }
+	}
 	option = { # 斯堪的纳维亚 SWE -> SCA
 		name = my_province_own_SCA
 		# alloc_tag = { cur_tag = SWE new_tag = SCA }
@@ -511,7 +549,7 @@ country_event = {
 		ai_chance = { factor = 0 }
 	}
 	option = { # 阿拉伯 EGY -> ARB
-		name = my_province_own_AR0
+		name = my_province_own_ARB_0
 		# alloc_tag = { cur_tag = EGY new_tag = ARB }
 		alloc_capital_01 = { province_value = 361							tag_value_0 = EGY tag_value_1 = ARB }
 		alloc_province_01 = { range_value = egypt_region					tag_value_0 = EGY tag_value_1 = ARB }
@@ -814,7 +852,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # set country
 	id = my_event.4
 	title = my_event_4_title
 	desc = my_event_4_desc
@@ -1004,10 +1042,17 @@ country_event = {
 		name = my_country_religion_after
 		# 天主教
 		alloc_country_province_religion = { tag_value = KON religion_value = catholic }
+		alloc_country_province_religion = { tag_value = HAB religion_value = catholic }
+		alloc_country_province_religion = { tag_value = PLC religion_value = catholic }
+		alloc_country_province_religion = { tag_value = SWA religion_value = catholic }
+		alloc_country_province_religion = { tag_value = ITA religion_value = catholic }
 		# 新教
 		alloc_country_province_religion = { tag_value = HAN religion_value = protestant }
+		alloc_country_province_religion = { tag_value = BRA religion_value = protestant }
 		alloc_country_province_religion = { tag_value = PRU religion_value = protestant }
+		alloc_country_province_religion = { tag_value = GRE religion_value = protestant }
 		alloc_country_province_religion = { tag_value = SCA religion_value = protestant }
+		alloc_country_province_religion = { tag_value = SWE religion_value = protestant }
 		alloc_country_province_religion = { tag_value = C01 religion_value = protestant }
 		alloc_country_province_religion = { tag_value = C02 religion_value = protestant }
 		alloc_country_province_religion = { tag_value = C03 religion_value = protestant }
@@ -1015,13 +1060,31 @@ country_event = {
 		# 改革宗
 		alloc_country_province_religion = { tag_value = HOL religion_value = reformed }
 		alloc_country_province_religion = { tag_value = NED religion_value = reformed }
+		alloc_country_province_religion = { tag_value = SWI religion_value = reformed }
 		# 圣公宗
 		alloc_country_province_religion = { tag_value = ENG religion_value = anglican }
 		alloc_country_province_religion = { tag_value = GBR religion_value = anglican }
 		# 东正教
 		alloc_country_province_religion = { tag_value = C00 religion_value = orthodox }
+		alloc_country_province_religion = { tag_value = RUS religion_value = orthodox }
+		alloc_country_province_religion = { tag_value = BUL religion_value = orthodox }
 		# 科普特正教
 		alloc_country_province_religion = { tag_value = ETH religion_value = coptic }
+		# 逊尼派
+		alloc_country_province_religion = { tag_value = TUN religion_value = sunni }
+		alloc_country_province_religion = { tag_value = EGY religion_value = sunni }
+		alloc_country_province_religion = { tag_value = TUR religion_value = sunni }
+		alloc_country_province_religion = { tag_value = TMB religion_value = sunni }
+		alloc_country_province_religion = { tag_value = ZAN religion_value = sunni }
+		alloc_country_province_religion = { tag_value = ARB religion_value = sunni }
+		alloc_country_province_religion = { tag_value = MSA religion_value = sunni }
+		# 什叶派
+		alloc_country_province_religion = { tag_value = PER religion_value = shiite }
+		# 拜物教/萨满教
+		alloc_country_province_religion = { tag_value = KON religion_value = shamanism }
+		alloc_country_province_religion = { tag_value = KNG religion_value = shamanism }
+		alloc_country_province_religion = { tag_value = BEN religion_value = shamanism }
+		alloc_province_religion = { tag_value = MAL religion_value = shamanism }
 		ai_chance = { factor = 0 }
 	}
 	option = { # 保存省份宗教
@@ -1189,10 +1252,10 @@ country_event = {
 		if = {
 			limit = {
 				NOT = {
-					has_global_flag = forbid_change_culture
+					has_global_flag = global_flag___forbid_change_culture
 				}
 			}
-			set_global_flag = forbid_change_culture
+			set_global_flag = global_flag___forbid_change_culture
 		}
 		ai_chance = { factor = 0 }
 	}
@@ -1354,6 +1417,86 @@ country_event = {
 		}
 		ai_chance = { factor = 0 }
 	}
+	option = { # 停战协议
+		name = my_add_truce_with
+		every_country = {
+			if = {
+				limit = {
+					NOT = {
+						tag = REB
+						tag = PIR
+						tag = NAT
+						tag = ROOT
+						march_of = ROOT
+						vassal_of = ROOT
+						junior_union_with = ROOT
+						is_colonial_nation_of = ROOT
+					}
+				}
+				every_country = {
+					if = {
+						limit = {
+							NOT = {
+								tag = REB
+								tag = PIR
+								tag = NAT
+								tag = ROOT
+								march_of = ROOT
+								vassal_of = ROOT
+								junior_union_with = ROOT
+								is_colonial_nation_of = ROOT
+								tag = PREV
+								march_of = PREV
+								vassal_of = PREV
+								junior_union_with = PREV
+								is_colonial_nation_of = PREV
+								# truce_with = PREV
+							}
+						}
+						add_truce_with = PREV		# 与指定国家签订一个和平条约
+					}
+				}
+			}
+		}
+		ai_chance = { factor = 0 }
+	}
+	option = { # 强制和平开关
+		name = my_white_peace
+            if = {
+                limit = {
+                    has_global_flag = global_flag___white_peace_enabled
+                }
+                clr_global_flag = global_flag___white_peace_enabled
+            }
+            else = {
+                set_global_flag = global_flag___white_peace_enabled
+            }
+		ai_chance = { factor = 0 }
+	}
+	# option = { # 保证独立
+	# 	name = my_create_guarantee
+	# 	every_country = {
+	# 		if = {
+	# 			limit = {
+	# 				NOT = {
+	# 					tag = REB
+	# 					tag = PIR
+	# 					tag = NAT
+	# 					tag = ROOT
+	# 					march_of = ROOT
+	# 					vassal_of = ROOT
+	# 					junior_union_with = ROOT
+	# 					is_colonial_nation_of = ROOT
+	# 					guaranteed_by = ROOT # 已经被保证独立的国家
+	# 				}
+	# 			}
+	# 			ROOT = {
+	# 				create_guarantee = PREV	# ROOT 保证独立 PREV
+	# 			}
+	# 		}
+	# 	}
+	# 	ai_chance = { factor = 0 }
+	# }
 	# option = { # 作弊
 	# 	name = my_cheat
 	# 	# swap_free_idea_group	# 为当前作用域检测国家理念是否相符，若不符则重置为正确的国家理念
@@ -1366,8 +1509,8 @@ country_event = {
 	}
 }
 
-country_event = {
-	id = my_event.5	# 事件1075改
+country_event = { # 事件1075改
+	id = my_event.5
 	is_triggered_only = yes
 	title = "EVTNAME1075"
 	desc = "EVTDESC1075"
@@ -1426,7 +1569,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # cash
 	id = my_event.6
 	title = my_event_6_title
 	desc = my_event_6_desc
@@ -1473,7 +1616,7 @@ country_event = {
 
 # event.1x
 
-country_event = {
+country_event = { # 基督教组
 	id = my_event.11
 	is_triggered_only = yes
 
@@ -1543,7 +1686,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 伊斯兰教组
 	id = my_event.12
 	is_triggered_only = yes
 
@@ -1585,7 +1728,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 东方宗教组
 	id = my_event.13
 	is_triggered_only = yes
 
@@ -1641,7 +1784,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 印度教组
 	id = my_event.14
 	is_triggered_only = yes
 
@@ -1676,7 +1819,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 原始宗教组
 	id = my_event.15
 	is_triggered_only = yes
 
@@ -1760,7 +1903,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 其他宗教组
 	id = my_event.16
 	is_triggered_only = yes
 
@@ -2031,7 +2174,7 @@ country_event = {
 # 	}
 # }
 
-country_event = {
+country_event = { # 占领省份后的处理
 	id = my_event.32
 	title = my_event_32_title
 	desc = my_event_32_desc
@@ -2099,7 +2242,7 @@ country_event = {
 	}
 }
 
-country_event = {
+country_event = { # 停止洗文化
 	id = my_event.33
 	title = my_event_33_title
 	desc = my_event_33_desc
@@ -2108,7 +2251,7 @@ country_event = {
 		months = 1
 	}
 	trigger = {
-		has_global_flag = forbid_change_culture
+		has_global_flag = global_flag___forbid_change_culture
 		any_owned_province = {
 			has_construction = culture		# 省份在洗文化
 		}
@@ -2130,3 +2273,54 @@ country_event = {
 		}
 	}
 }
+
+country_event = { # 强制和平
+	id = my_event.34
+	title = my_event_34_title
+	desc = my_event_34_desc
+
+	mean_time_to_happen = {
+		months = 1
+	}
+	trigger = {
+		# ai = yes
+	}
+    immediate = {
+        if = {
+            limit = {
+                is_at_war = yes
+                has_global_flag = global_flag___white_peace_enabled
+            }
+
+            every_country = {
+                limit = {
+                    # war_with = X				# 该国正与国家 X 处于战争状态
+                    # offensive_war_with = X	# 该国正与国家 X 处于进攻性战争状态
+                    # defensive_war_with = X	# 该国家正与国家 X 处于防御性战争状态
+                    is_in_war = {
+                        attacker_leader = THIS
+                        defender_leader = ROOT
+                    }
+                }
+                if = {
+                    limit = {
+						# war_score = 50
+                        war_score_against = {
+                            who = ROOT
+                            value = 50
+                        }
+                    }
+
+                    white_peace = ROOT
+                }
+            }
+        }
+    }
+	option = {
+		name = my_close
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
