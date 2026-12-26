@@ -959,3 +959,17 @@ my_remove_all_basic_ideas = {
 	remove_idea_group = plutocracy_ideas
 	remove_idea_group = mercenary_ideas
 }
+
+my_effect_set_or_clear_global_flag = {
+	if = {
+		limit = {
+			has_global_flag = $flag_value$
+		}
+		clr_global_flag = $flag_value$
+		add_treasury = -1
+	}
+	else = {
+		set_global_flag = $flag_value$
+		add_treasury = 1
+	}
+}

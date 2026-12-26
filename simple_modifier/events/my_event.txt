@@ -939,6 +939,14 @@ country_event = { # set country
 		}
 		ai_chance = { factor = 0 }
 	}
+	option = { # 神罗国家
+		name = my_country_emperor_part_march
+		alloc_march = { main_tag = FRA subject_tag = SPA }
+		alloc_march = { main_tag = FRA subject_tag = GBR }
+		alloc_march = { main_tag = FRA subject_tag = ITA }
+		alloc_march = { main_tag = FRA subject_tag = NED }
+		ai_chance = { factor = 0 }
+	}
 	option = { # 神罗省份
 		name = my_province_emperor
 		europe = {											# 大陆
@@ -1046,11 +1054,12 @@ country_event = { # set country
 		alloc_country_province_religion = { tag_value = PLC religion_value = catholic }
 		alloc_country_province_religion = { tag_value = SWA religion_value = catholic }
 		alloc_country_province_religion = { tag_value = ITA religion_value = catholic }
+		alloc_country_province_religion = { tag_value = AUH religion_value = catholic }
 		# 新教
 		alloc_country_province_religion = { tag_value = HAN religion_value = protestant }
 		alloc_country_province_religion = { tag_value = BRA religion_value = protestant }
 		alloc_country_province_religion = { tag_value = PRU religion_value = protestant }
-		alloc_country_province_religion = { tag_value = GRE religion_value = protestant }
+		alloc_country_province_religion = { tag_value = GER religion_value = protestant }
 		alloc_country_province_religion = { tag_value = SCA religion_value = protestant }
 		alloc_country_province_religion = { tag_value = SWE religion_value = protestant }
 		alloc_country_province_religion = { tag_value = C01 religion_value = protestant }
@@ -1249,13 +1258,8 @@ country_event = { # set country
 	}
 	option = { # 禁止洗文化
 		name = my_forbid_change_culture
-		if = {
-			limit = {
-				NOT = {
-					has_global_flag = global_flag___forbid_change_culture
-				}
-			}
-			set_global_flag = global_flag___forbid_change_culture
+		my_effect_set_or_clear_global_flag = {
+			flag_value = global_flag___forbid_change_culture
 		}
 		ai_chance = { factor = 0 }
 	}
@@ -1462,15 +1466,9 @@ country_event = { # set country
 	}
 	option = { # 强制和平开关
 		name = my_white_peace
-            if = {
-                limit = {
-                    has_global_flag = global_flag___white_peace_enabled
-                }
-                clr_global_flag = global_flag___white_peace_enabled
-            }
-            else = {
-                set_global_flag = global_flag___white_peace_enabled
-            }
+		my_effect_set_or_clear_global_flag = {
+			flag_value = global_flag___white_peace_enabled
+		}
 		ai_chance = { factor = 0 }
 	}
 	# option = { # 保证独立
@@ -1497,12 +1495,12 @@ country_event = { # set country
 	# 	}
 	# 	ai_chance = { factor = 0 }
 	# }
-	# option = { # 作弊
-	# 	name = my_cheat
-	# 	# swap_free_idea_group	# 为当前作用域检测国家理念是否相符，若不符则重置为正确的国家理念
-	# 	# add_estate_loyalty = { estate = estate_janissaries loyalty = 100 }
-	# 	ai_chance = { factor = 0 }
-	# }
+	option = { # 作弊
+		name = my_cheat
+		# swap_free_idea_group	# 为当前作用域检测国家理念是否相符，若不符则重置为正确的国家理念
+		# add_estate_loyalty = { estate = estate_janissaries loyalty = 100 }
+		ai_chance = { factor = 0 }
+	}
 	option = { # 关闭
 		name = my_close
 		ai_chance = { factor = 100 }
@@ -2274,7 +2272,7 @@ country_event = { # 停止洗文化
 	}
 }
 
-country_event = { # 强制和平
+country_event = { # 战争盟主强制和平
 	id = my_event.34
 	title = my_event_34_title
 	desc = my_event_34_desc
@@ -2283,37 +2281,42 @@ country_event = { # 强制和平
 		months = 1
 	}
 	trigger = {
-		# ai = yes
+		ai = yes
+		is_subject = no
+        is_at_war = yes
+		OR = {
+			is_in_war = {
+				attacker_leader = ROOT
+			}
+			is_in_war = {
+				defender_leader = ROOT
+			}
+		}
+        has_global_flag = global_flag___white_peace_enabled
 	}
     immediate = {
-        if = {
-            limit = {
-                is_at_war = yes
-                has_global_flag = global_flag___white_peace_enabled
-            }
-
-            every_country = {
-                limit = {
-                    # war_with = X				# 该国正与国家 X 处于战争状态
-                    # offensive_war_with = X	# 该国正与国家 X 处于进攻性战争状态
-                    # defensive_war_with = X	# 该国家正与国家 X 处于防御性战争状态
-                    is_in_war = {
-                        attacker_leader = THIS
-                        defender_leader = ROOT
-                    }
-                }
-                if = {
-                    limit = {
-						# war_score = 50
-                        war_score_against = {
-                            who = ROOT
-                            value = 50
-                        }
-                    }
-
-                    white_peace = ROOT
-                }
-            }
+        every_war_enemy_country = {
+			if = {
+				limit = {
+					ai = yes
+					is_subject = no
+        			# is_at_war = yes
+					# war_with = ROOT			# 该国正与国家 X 处于战争状态
+					# is_in_coalition_war = no	# 处于包围网战争状态
+					# offensive_war_with = X	# 该国正与国家 X 处于进攻性战争状态
+					# defensive_war_with = X	# 该国家正与国家 X 处于防御性战争状态
+					# war_score = 50
+					ROOT = {
+						war_score_against = {	# x 对 who 的战争得分
+							who = PREV
+							value = 50
+						}
+					}
+				}
+                ROOT = {
+					white_peace = PREV
+				}
+			}
         }
     }
 	option = {
@@ -2323,4 +2326,3 @@ country_event = { # 强制和平
 		}
 	}
 }
-

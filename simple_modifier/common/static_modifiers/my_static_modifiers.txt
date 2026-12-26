@@ -6,6 +6,7 @@ all_nations = {
 	country_admin_power = 5						# 每月额外获得行政君主力量点数
 	country_diplomatic_power = 5				# 每月额外获得外交君主力量点数
 	country_military_power = 5					# 每月额外获得军事君主力量点数
+	# global_tax_income = -120000				# 年度税收
 	# global_colonial_growth = -1000			# 全局移民增长
 	# merchants = 1								# 商人数量
 	# colonists = -10							# 殖民队数量
